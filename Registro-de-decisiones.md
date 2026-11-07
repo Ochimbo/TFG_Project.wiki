@@ -4,7 +4,7 @@ Decisiones del proyecto, con su motivo. Las directoras revisan la redacción de 
 
 ## Memoria
 
-| Fecha | Decisión | Motivo |
+| Fecha       | Decisión | Motivo |
 |---|---|---|
 | 02-11-2026 | La memoria se escribe en castellano, con el resumen también en catalán e inglés. | Lo pidieron las directoras para el resumen; el resto se mantiene en castellano. |
 | 02-11-2026 | Cada informe se entrega también en .docx, en el Drive. | Las directoras comentan en .docx, no en PDF. |
